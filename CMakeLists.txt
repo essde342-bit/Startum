@@ -53,6 +53,7 @@ add_library(cs2_esp SHARED
 target_include_directories(cs2_esp PRIVATE
 	${imgui_SOURCE_DIR}
 	${imgui_SOURCE_DIR}/backends
+	${minhook_SOURCE_DIR}/include
 )
 
 target_link_libraries(cs2_esp PRIVATE
