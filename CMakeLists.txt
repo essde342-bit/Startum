@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.20)
-project(cs2_esp LANGUAGES CXX)
+project(cs2_esp LANGUAGES C CXX)
 
 if (NOT WIN32)
 	message(FATAL_ERROR "This project targets Windows (D3D11 / client.dll injection) only.")
